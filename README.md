@@ -1,4 +1,4 @@
-# Sonyflake
+# INTERSTELLAR DEPARTMENT OF TRANSPORTATION
 
 [![GoDoc](https://pkg.go.dev/badge/github.com/sony/sonyflake/v2?utm_source=godoc)](https://pkg.go.dev/github.com/sony/sonyflake/v2)
 [![Go Report Card](https://goreportcard.com/badge/github.com/sony/sonyflake/v2)](https://goreportcard.com/report/github.com/sony/sonyflake/v2)
